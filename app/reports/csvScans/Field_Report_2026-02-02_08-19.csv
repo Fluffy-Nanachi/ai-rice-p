@@ -1,0 +1,10 @@
+Metric,Value
+Farm Health Index,51.11
+Status,CRITICAL
+Dominant Disease,BrownSpot
+Samples Analyzed,9
+
+Disease,Percentage
+BrownSpot,55.56
+LeafBlast,22.22
+Hispa,22.22

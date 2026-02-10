@@ -1,0 +1,768 @@
+[
+  {
+    "disease": "Healthy",
+    "confidence": 0.5891269445419312,
+    "time": "2026-01-29 17:28:14"
+  },
+  {
+    "disease": "BrownSpot",
+    "confidence": 0.9682837128639221,
+    "time": "2026-01-29 17:28:55"
+  },
+  {
+    "disease": "BrownSpot",
+    "confidence": 0.6301907896995544,
+    "time": "2026-01-29 17:31:52"
+  },
+  {
+    "total_samples": 297,
+    "distribution": {
+      "Healthy": 168,
+      "Hispa": 58,
+      "LeafBlast": 14,
+      "BrownSpot": 57
+    },
+    "farm_health": 83.6,
+    "status": "GOOD",
+    "timestamp": "2026-01-29 17:40:30"
+  },
+  {
+    "total_samples": 32,
+    "distribution": {
+      "Healthy": 15,
+      "BrownSpot": 13,
+      "Hispa": 2,
+      "LeafBlast": 2
+    },
+    "farm_health": 81.56,
+    "status": "GOOD",
+    "timestamp": "2026-01-29 17:43:13"
+  },
+  {
+    "total_samples": 33,
+    "distribution": {
+      "Healthy": 16,
+      "BrownSpot": 13,
+      "Hispa": 2,
+      "LeafBlast": 2
+    },
+    "farm_health": 82.12,
+    "status": "GOOD",
+    "timestamp": "2026-01-29 17:44:06"
+  },
+  {
+    "total_samples": 16,
+    "distribution": {
+      "Hispa": 5,
+      "Healthy": 8,
+      "BrownSpot": 3
+    },
+    "farm_health": 81.88,
+    "status": "GOOD",
+    "timestamp": "2026-01-29 17:46:53"
+  },
+  {
+    "total_samples": 33,
+    "distribution": {
+      "BrownSpot": 8,
+      "Healthy": 14,
+      "LeafBlast": 9,
+      "Hispa": 2
+    },
+    "farm_health": 73.94,
+    "status": "GOOD",
+    "timestamp": "2026-01-29 17:47:09"
+  },
+  {
+    "total_samples": 34,
+    "distribution": {
+      "Healthy": 17,
+      "BrownSpot": 13,
+      "Hispa": 4
+    },
+    "farm_health": 83.82,
+    "status": "GOOD",
+    "timestamp": "2026-01-29 17:48:05"
+  },
+  {
+    "farm_health": 82.95,
+    "status": "GOOD",
+    "total_samples": 44,
+    "distribution": {
+      "Healthy": 22,
+      "BrownSpot": 17,
+      "LeafBlast": 2,
+      "Hispa": 3
+    },
+    "time": "2026-01-29T17:52:09.459833"
+  },
+  {
+    "farm_health": 75.71,
+    "status": "MODERATE",
+    "dominant_disease": "Healthy",
+    "total_samples": 105,
+    "distribution": {
+      "BrownSpot": 35.24,
+      "Healthy": 46.67,
+      "Hispa": 12.38,
+      "LeafBlast": 5.71
+    },
+    "time": "2026-01-29T17:56:21.754129"
+  },
+  {
+    "farm_health": 79.28,
+    "status": "MODERATE",
+    "dominant_disease": "BrownSpot",
+    "total_samples": 69,
+    "distribution": {
+      "BrownSpot": 49.28,
+      "Healthy": 49.28,
+      "LeafBlast": 1.45
+    },
+    "time": "2026-01-29T18:00:43.334921"
+  },
+  {
+    "farm_health": 87.69,
+    "status": "GOOD",
+    "dominant_disease": "Healthy",
+    "total_samples": 26,
+    "distribution": {
+      "BrownSpot": 11.54,
+      "Healthy": 73.08,
+      "Hispa": 15.38
+    },
+    "recommendations": {
+      "immediate": [
+        "Maintain current crop management practices",
+        "Continue regular field monitoring"
+      ],
+      "management": [
+        "Apply balanced fertilization",
+        "Avoid excessive nitrogen use"
+      ],
+      "benefit": "Maintains optimal yield potential"
+    },
+    "time": "2026-01-29T18:04:05.867374"
+  },
+  {
+    "farm_health": 71.33,
+    "status": "MODERATE",
+    "dominant_disease": "BrownSpot",
+    "total_samples": 15,
+    "distribution": {
+      "BrownSpot": 40.0,
+      "Healthy": 40.0,
+      "LeafBlast": 13.33,
+      "Hispa": 6.67
+    },
+    "recommendations": {
+      "immediate": [
+        "Apply Mancozeb or Propiconazole within 3\u20135 days",
+        "Avoid overhead irrigation"
+      ],
+      "management": [
+        "Improve field drainage",
+        "Remove infected crop residues after harvest"
+      ],
+      "benefit": "Early treatment can reduce yield loss by 20\u201330%"
+    },
+    "time": "2026-01-29T18:06:24.663683"
+  },
+  {
+    "farm_health": 81.25,
+    "status": "MODERATE",
+    "dominant_disease": "Healthy",
+    "total_samples": 8,
+    "distribution": {
+      "Healthy": 62.5,
+      "Hispa": 37.5
+    },
+    "recommendations": {
+      "immediate": [
+        "Maintain current crop management practices",
+        "Continue regular field monitoring"
+      ],
+      "management": [
+        "Apply balanced fertilization",
+        "Avoid excessive nitrogen use"
+      ],
+      "benefit": "Maintains optimal yield potential"
+    },
+    "time": "2026-01-29T21:01:43.400539"
+  },
+  {
+    "farm_health": 48.17,
+    "status": "CRITICAL",
+    "dominant_disease": "Hispa",
+    "total_samples": 60,
+    "distribution": {
+      "Hispa": 63.33,
+      "LeafBlast": 18.33,
+      "BrownSpot": 18.33
+    },
+    "recommendations": {
+      "immediate": [
+        "Apply recommended insecticide (e.g., Chlorpyrifos)",
+        "Remove heavily infested leaves manually if possible"
+      ],
+      "management": [
+        "Maintain proper water level",
+        "Encourage natural predators"
+      ],
+      "benefit": "Controls leaf damage and prevents spread"
+    },
+    "time": "2026-01-29T21:02:45.519957"
+  },
+  {
+    "farm_health": 81.25,
+    "status": "MODERATE",
+    "dominant_disease": "Healthy",
+    "total_samples": 8,
+    "distribution": {
+      "Healthy": 62.5,
+      "Hispa": 37.5
+    },
+    "recommendations": {
+      "immediate": [
+        "Maintain current crop management practices",
+        "Continue regular field monitoring"
+      ],
+      "management": [
+        "Apply balanced fertilization",
+        "Avoid excessive nitrogen use"
+      ],
+      "benefit": "Maintains optimal yield potential"
+    },
+    "time": "2026-01-29T21:05:29.200000"
+  },
+  {
+    "farm_health": 62.0,
+    "status": "MODERATE",
+    "dominant_disease": "Hispa",
+    "total_samples": 25,
+    "distribution": {
+      "Hispa": 48.0,
+      "BrownSpot": 28.0,
+      "Healthy": 20.0,
+      "LeafBlast": 4.0
+    },
+    "recommendations": {
+      "immediate": [
+        "Apply recommended insecticide (e.g., Chlorpyrifos)",
+        "Remove heavily infested leaves manually if possible"
+      ],
+      "management": [
+        "Maintain proper water level",
+        "Encourage natural predators"
+      ],
+      "benefit": "Controls leaf damage and prevents spread"
+    },
+    "time": "2026-01-29T21:08:37.443716"
+  },
+  {
+    "farm_health": 60.0,
+    "status": "MODERATE",
+    "dominant_disease": "BrownSpot",
+    "total_samples": 1,
+    "distribution": {
+      "BrownSpot": 100.0
+    },
+    "recommendations": {
+      "immediate": [
+        "Apply Mancozeb or Propiconazole within 3\u20135 days",
+        "Avoid overhead irrigation"
+      ],
+      "management": [
+        "Improve field drainage",
+        "Remove infected crop residues after harvest"
+      ],
+      "benefit": "Early treatment can reduce yield loss by 20\u201330%"
+    },
+    "time": "2026-01-29T21:10:07.107527"
+  },
+  {
+    "farm_health": 60.0,
+    "status": "MODERATE",
+    "dominant_disease": "BrownSpot",
+    "total_samples": 1,
+    "distribution": {
+      "BrownSpot": 100.0
+    },
+    "recommendations": {
+      "immediate": [
+        "Apply Mancozeb or Propiconazole within 3\u20135 days",
+        "Avoid overhead irrigation"
+      ],
+      "management": [
+        "Improve field drainage",
+        "Remove infected crop residues after harvest"
+      ],
+      "benefit": "Early treatment can reduce yield loss by 20\u201330%"
+    },
+    "time": "2026-01-29T21:10:45.961347"
+  },
+  {
+    "farm_health": 60.0,
+    "status": "MODERATE",
+    "dominant_disease": "BrownSpot",
+    "total_samples": 1,
+    "distribution": {
+      "BrownSpot": 100.0
+    },
+    "recommendations": {
+      "immediate": [
+        "Apply Mancozeb or Propiconazole within 3\u20135 days",
+        "Avoid overhead irrigation"
+      ],
+      "management": [
+        "Improve field drainage",
+        "Remove infected crop residues after harvest"
+      ],
+      "benefit": "Early treatment can reduce yield loss by 20\u201330%"
+    },
+    "time": "2026-01-29T21:11:57.668769"
+  },
+  {
+    "farm_health": 60.0,
+    "status": "MODERATE",
+    "dominant_disease": "BrownSpot",
+    "total_samples": 1,
+    "distribution": {
+      "BrownSpot": 100.0
+    },
+    "recommendations": {
+      "immediate": [
+        "Apply Mancozeb or Propiconazole within 3\u20135 days",
+        "Avoid overhead irrigation"
+      ],
+      "management": [
+        "Improve field drainage",
+        "Remove infected crop residues after harvest"
+      ],
+      "benefit": "Early treatment can reduce yield loss by 20\u201330%"
+    },
+    "time": "2026-01-29T21:12:24.872850"
+  },
+  {
+    "farm_health": 60.0,
+    "status": "MODERATE",
+    "dominant_disease": "BrownSpot",
+    "total_samples": 1,
+    "distribution": {
+      "BrownSpot": 100.0
+    },
+    "recommendations": {
+      "immediate": [
+        "Apply Mancozeb or Propiconazole within 3\u20135 days",
+        "Avoid overhead irrigation"
+      ],
+      "management": [
+        "Improve field drainage",
+        "Remove infected crop residues after harvest"
+      ],
+      "benefit": "Early treatment can reduce yield loss by 20\u201330%"
+    },
+    "time": "2026-01-29T21:13:03.177593"
+  },
+  {
+    "farm_health": 66.54,
+    "status": "MODERATE",
+    "dominant_disease": "BrownSpot",
+    "total_samples": 81,
+    "distribution": {
+      "BrownSpot": 77.78,
+      "Healthy": 18.52,
+      "Hispa": 1.23,
+      "LeafBlast": 2.47
+    },
+    "recommendations": {
+      "immediate": [
+        "Apply Mancozeb or Propiconazole within 3\u20135 days",
+        "Avoid overhead irrigation"
+      ],
+      "management": [
+        "Improve field drainage",
+        "Remove infected crop residues after harvest"
+      ],
+      "benefit": "Early treatment can reduce yield loss by 20\u201330%"
+    },
+    "time": "2026-01-29T21:16:02.313684"
+  },
+  {
+    "farm_health": 75.0,
+    "status": "MODERATE",
+    "dominant_disease": "BrownSpot",
+    "total_samples": 8,
+    "distribution": {
+      "Healthy": 37.5,
+      "BrownSpot": 62.5
+    },
+    "recommendations": {
+      "immediate": [
+        "Apply Mancozeb or Propiconazole within 3\u20135 days",
+        "Avoid overhead irrigation"
+      ],
+      "management": [
+        "Improve field drainage",
+        "Remove infected crop residues after harvest"
+      ],
+      "benefit": "Early treatment can reduce yield loss by 20\u201330%"
+    },
+    "time": "2026-01-29T21:31:53.937707"
+  },
+  {
+    "farm_health": 50.0,
+    "status": "MODERATE",
+    "dominant_disease": "Hispa",
+    "total_samples": 7,
+    "distribution": {
+      "Hispa": 100.0
+    },
+    "recommendations": {
+      "immediate": [
+        "Apply recommended insecticide (e.g., Chlorpyrifos)",
+        "Remove heavily infested leaves manually if possible"
+      ],
+      "management": [
+        "Maintain proper water level",
+        "Encourage natural predators"
+      ],
+      "benefit": "Controls leaf damage and prevents spread"
+    },
+    "time": "2026-01-29T21:32:45.088428"
+  },
+  {
+    "farm_health": 81.25,
+    "status": "MODERATE",
+    "dominant_disease": "Healthy",
+    "total_samples": 8,
+    "distribution": {
+      "Healthy": 62.5,
+      "Hispa": 37.5
+    },
+    "recommendations": {
+      "immediate": [
+        "Maintain current crop management practices",
+        "Continue regular field monitoring"
+      ],
+      "management": [
+        "Apply balanced fertilization",
+        "Avoid excessive nitrogen use"
+      ],
+      "benefit": "Maintains optimal yield potential"
+    },
+    "time": "2026-01-31T17:17:10.347739"
+  },
+  {
+    "farm_health": 48.17,
+    "status": "CRITICAL",
+    "dominant_disease": "Hispa",
+    "total_samples": 60,
+    "distribution": {
+      "Hispa": 63.33,
+      "LeafBlast": 18.33,
+      "BrownSpot": 18.33
+    },
+    "recommendations": {
+      "immediate": [
+        "Apply recommended insecticide (e.g., Chlorpyrifos)",
+        "Remove heavily infested leaves manually if possible"
+      ],
+      "management": [
+        "Maintain proper water level",
+        "Encourage natural predators"
+      ],
+      "benefit": "Controls leaf damage and prevents spread"
+    },
+    "time": "2026-01-31T17:17:41.970634"
+  },
+  {
+    "farm_health": 62.0,
+    "status": "MODERATE",
+    "dominant_disease": "Hispa",
+    "total_samples": 25,
+    "distribution": {
+      "Hispa": 48.0,
+      "BrownSpot": 28.0,
+      "Healthy": 20.0,
+      "LeafBlast": 4.0
+    },
+    "recommendations": {
+      "immediate": [
+        "Apply recommended insecticide (e.g., Chlorpyrifos)",
+        "Remove heavily infested leaves manually if possible"
+      ],
+      "management": [
+        "Maintain proper water level",
+        "Encourage natural predators"
+      ],
+      "benefit": "Controls leaf damage and prevents spread"
+    },
+    "time": "2026-01-31T17:19:46.528880"
+  },
+  {
+    "timestamp": "2026-01-31T17:28:07.113179",
+    "farm_health": 62.0,
+    "distribution": {
+      "Hispa": 48.0,
+      "BrownSpot": 28.0,
+      "Healthy": 20.0,
+      "LeafBlast": 4.0
+    },
+    "status": "MODERATE"
+  },
+  {
+    "timestamp": "2026-01-31T17:30:56.666065",
+    "farm_health": 62.0,
+    "distribution": {
+      "Hispa": 48.0,
+      "BrownSpot": 28.0,
+      "Healthy": 20.0,
+      "LeafBlast": 4.0
+    },
+    "status": "MODERATE"
+  },
+  {
+    "timestamp": "2026-01-31T17:32:59.748600",
+    "farm_health": 62.0,
+    "distribution": {
+      "Hispa": 48.0,
+      "BrownSpot": 28.0,
+      "Healthy": 20.0,
+      "LeafBlast": 4.0
+    },
+    "status": "MODERATE"
+  },
+  {
+    "timestamp": "2026-01-31T17:34:00.487294",
+    "farm_health": 62.0,
+    "distribution": {
+      "Hispa": 48.0,
+      "BrownSpot": 28.0,
+      "Healthy": 20.0,
+      "LeafBlast": 4.0
+    },
+    "status": "MODERATE"
+  },
+  {
+    "timestamp": "2026-01-31T17:37:29.274436",
+    "farm_health": 62.0,
+    "distribution": {
+      "Hispa": 48.0,
+      "BrownSpot": 28.0,
+      "Healthy": 20.0,
+      "LeafBlast": 4.0
+    },
+    "status": "MODERATE"
+  },
+  {
+    "timestamp": "2026-01-31T17:38:06.356771",
+    "farm_health": 62.0,
+    "distribution": {
+      "Hispa": 48.0,
+      "BrownSpot": 28.0,
+      "Healthy": 20.0,
+      "LeafBlast": 4.0
+    },
+    "status": "MODERATE"
+  },
+  {
+    "timestamp": "2026-01-31T17:41:48.025680",
+    "farm_health": 62.0,
+    "distribution": {
+      "Hispa": 48.0,
+      "BrownSpot": 28.0,
+      "Healthy": 20.0,
+      "LeafBlast": 4.0
+    },
+    "status": "MODERATE"
+  },
+  {
+    "timestamp": "2026-01-31T17:42:24.924340",
+    "farm_health": 81.25,
+    "distribution": {
+      "Healthy": 62.5,
+      "Hispa": 37.5
+    },
+    "status": "MODERATE"
+  },
+  {
+    "timestamp": "2026-01-31T17:42:44.647596",
+    "farm_health": 48.17,
+    "distribution": {
+      "Hispa": 63.33,
+      "LeafBlast": 18.33,
+      "BrownSpot": 18.33
+    },
+    "status": "CRITICAL"
+  },
+  {
+    "timestamp": "2026-01-31T17:48:00.872136",
+    "farm_health": 62.0,
+    "distribution": {
+      "Hispa": 48.0,
+      "BrownSpot": 28.0,
+      "Healthy": 20.0,
+      "LeafBlast": 4.0
+    },
+    "status": "MODERATE"
+  },
+  {
+    "timestamp": "2026-02-02T08:19:23.839899",
+    "farm_health": 51.11,
+    "distribution": {
+      "BrownSpot": 55.56,
+      "LeafBlast": 22.22,
+      "Hispa": 22.22
+    },
+    "status": "CRITICAL"
+  },
+  {
+    "timestamp": "2026-02-02T08:29:27.666137",
+    "farm_health": 62.0,
+    "distribution": {
+      "Hispa": 48.0,
+      "BrownSpot": 28.0,
+      "Healthy": 20.0,
+      "LeafBlast": 4.0
+    },
+    "status": "MODERATE"
+  },
+  {
+    "timestamp": "2026-02-02T11:42:04.874020",
+    "farm_health": 54.44,
+    "distribution": {
+      "BrownSpot": 44.44,
+      "Hispa": 55.56
+    },
+    "status": "MODERATE"
+  },
+  {
+    "timestamp": "2026-02-02T13:33:40.536012",
+    "farm_health": 78.33,
+    "distribution": {
+      "Healthy": 45.83,
+      "BrownSpot": 54.17
+    },
+    "status": "MODERATE"
+  },
+  {
+    "timestamp": "2026-02-02T14:15:44.280672",
+    "farm_health": 30.0,
+    "distribution": {
+      "LeafBlast": 100.0
+    },
+    "status": "CRITICAL"
+  },
+  {
+    "timestamp": "2026-02-02T14:15:44.321852",
+    "farm_health": 30.0,
+    "distribution": {
+      "LeafBlast": 100.0
+    },
+    "status": "CRITICAL"
+  },
+  {
+    "timestamp": "2026-02-02T14:16:20.448724",
+    "farm_health": 60.0,
+    "distribution": {
+      "BrownSpot": 100.0
+    },
+    "status": "MODERATE"
+  },
+  {
+    "timestamp": "2026-02-02T14:56:21.497810",
+    "farm_health": 62.0,
+    "distribution": {
+      "Hispa": 48.0,
+      "BrownSpot": 28.0,
+      "Healthy": 20.0,
+      "LeafBlast": 4.0
+    },
+    "status": "MODERATE"
+  },
+  {
+    "timestamp": "2026-02-02T14:57:03.172204",
+    "farm_health": 60.0,
+    "distribution": {
+      "BrownSpot": 100.0
+    },
+    "status": "MODERATE"
+  },
+  {
+    "timestamp": "2026-02-02T16:04:47.419018",
+    "farm_health": 81.25,
+    "distribution": {
+      "Healthy": 62.5,
+      "Hispa": 37.5
+    },
+    "status": "MODERATE"
+  },
+  {
+    "timestamp": "2026-02-02T16:05:07.458547",
+    "farm_health": 62.0,
+    "distribution": {
+      "Hispa": 48.0,
+      "BrownSpot": 28.0,
+      "Healthy": 20.0,
+      "LeafBlast": 4.0
+    },
+    "status": "MODERATE"
+  },
+  {
+    "timestamp": "2026-02-02T16:05:54.546041",
+    "farm_health": 55.0,
+    "distribution": {
+      "LeafBlast": 10.0,
+      "BrownSpot": 70.0,
+      "Hispa": 20.0
+    },
+    "status": "MODERATE"
+  },
+  {
+    "timestamp": "2026-02-02T16:08:54.339821",
+    "farm_health": 62.0,
+    "distribution": {
+      "Hispa": 48.0,
+      "BrownSpot": 28.0,
+      "Healthy": 20.0,
+      "LeafBlast": 4.0
+    },
+    "status": "MODERATE"
+  },
+  {
+    "timestamp": "2026-02-02T16:09:02.637718",
+    "farm_health": 81.25,
+    "distribution": {
+      "Healthy": 62.5,
+      "Hispa": 37.5
+    },
+    "status": "MODERATE"
+  },
+  {
+    "timestamp": "2026-02-02T16:09:31.915117",
+    "farm_health": 66.67,
+    "distribution": {
+      "BrownSpot": 83.33,
+      "Healthy": 16.67
+    },
+    "status": "MODERATE"
+  },
+  {
+    "timestamp": "2026-02-02T16:17:58.077162",
+    "farm_health": 62.67,
+    "distribution": {
+      "BrownSpot": 93.33,
+      "Healthy": 6.67
+    },
+    "status": "MODERATE"
+  },
+  {
+    "timestamp": "2026-02-02T16:36:13.965858",
+    "farm_health": 60.0,
+    "distribution": {
+      "BrownSpot": 100.0
+    },
+    "status": "MODERATE"
+  }
+]

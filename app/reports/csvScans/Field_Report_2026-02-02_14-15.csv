@@ -1,0 +1,8 @@
+Metric,Value
+Farm Health Index,30.0
+Status,CRITICAL
+Dominant Disease,LeafBlast
+Samples Analyzed,1
+
+Disease,Percentage
+LeafBlast,100.0
